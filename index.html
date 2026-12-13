@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nama Kamu – Portofolio</title>
+<meta name="description" content="Portofolio Nama Kamu: profil, pendidikan, pengalaman, keahlian, proyek, sertifikat, dan kontak.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0a7d3e;--green-d:#06582b;--gold:#f6b81a;--gold-d:#d99a00;--bg:#f4f8f5;--ink:#1d2b22;--muted:#5d6b62;--line:#dbe6de;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:400 1rem/1.65 Poppins,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--green)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+
+/* navbar */
+.nav{position:sticky;top:0;z-index:10;background:var(--green);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-weight:700;font-size:1.1rem;display:flex;align-items:center;gap:.6rem}
+.brand i{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--gold);color:var(--green-d);font-style:normal;font-weight:700}
+.nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;overflow-x:auto}
+.nav a{color:#fff;text-decoration:none;font-weight:500;font-size:.92rem;white-space:nowrap}
+.nav a:hover{color:var(--gold)}
+@media(max-width:720px){.brand span{display:none}}
+
+/* hero */
+.hero{background:linear-gradient(135deg,var(--green-d),var(--green));color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;bottom:-110px;width:340px;height:340px;border-radius:50%;background:var(--gold);opacity:.9}
+.hero .wrap{display:grid;gap:2rem;padding-top:3.5rem;padding-bottom:4.5rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:.25rem 0 1rem;font-weight:700}
+.hero p{max-width:34rem;margin:0 0 1.5rem;opacity:.95}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--gold)}
+.btn.primary{background:var(--gold);color:var(--green-d)}
+.btn.primary:hover{background:var(--gold-d);border-color:var(--gold-d)}
+.btn.ghost{color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.photo{width:150px;height:150px;border-radius:50%;background:#fff;color:var(--green);display:grid;place-items:center;font-weight:700;font-size:.9rem;border:5px solid var(--gold);text-align:center}
+@media(min-width:760px){.hero .wrap{grid-template-columns:1fr 220px;align-items:center}.photo{width:200px;height:200px}}
+
+/* quick stats */
+.stats{margin-top:-2.2rem;position:relative;z-index:2}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
+.stat{background:var(--card);border-radius:14px;padding:1rem;text-align:center;box-shadow:0 4px 14px rgba(10,125,62,.12)}
+.stat b{display:block;font-size:1.6rem;color:var(--green)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+section{padding:3.5rem 0 0}
+h2{font-size:1.6rem;margin:0 0 .4rem;color:var(--green-d)}
+h2::after{content:"";display:block;width:52px;height:4px;border-radius:4px;background:var(--gold);margin-top:.5rem}
+.sub{color:var(--muted);margin:.75rem 0 1.5rem;max-width:36rem}
+.grid{display:grid;gap:1rem}
+@media(min-width:720px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.25rem}
+.card h3{margin:0 0 .25rem;font-size:1.05rem}
+.card p{margin:.25rem 0;color:var(--muted);font-size:.95rem}
+.meta{font-size:.85rem;font-weight:600;color:var(--gold-d)}
+.project{border-top:5px solid var(--gold)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.75rem 0;padding:0;list-style:none}
+.tags li{background:#e6f3ea;color:var(--green-d);border-radius:999px;padding:.1rem .7rem;font-size:.8rem;font-weight:500}
+
+/* timeline */
+.timeline{border-left:3px solid var(--gold);padding-left:1.25rem;display:grid;gap:1rem}
+.timeline .card{position:relative}
+.timeline .card::before{content:"";position:absolute;left:-1.85rem;top:1.4rem;width:14px;height:14px;border-radius:50%;background:var(--green);border:3px solid var(--bg)}
+
+/* skills */
+.bar{margin:.6rem 0}
+.bar div:first-child{display:flex;justify-content:space-between;font-size:.9rem;font-weight:500}
+.track{height:8px;border-radius:8px;background:#e1ece4;margin-top:.25rem;overflow:hidden}
+.track i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--gold))}
+
+/* contact + footer */
+.contact{background:var(--green);color:#fff;border-radius:18px;padding:2rem;display:grid;gap:1rem}
+.contact h2{color:#fff}
+.contact a{color:var(--gold)}
+footer{margin-top:3.5rem;background:var(--green-d);color:#cfe6d6;text-align:center;padding:1.25rem;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="brand"><i>N</i><span>Nama Kamu</span></div>
+    <ul>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#pendidikan">Pendidikan</a></li>
+      <li><a href="#pengalaman">Pengalaman</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#sertifikat">Sertifikat</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p style="margin:0 0 .25rem;font-weight:500">Selamat datang di portofolio saya</p>
+      <h1>Halo, saya Nama Kamu. [Profesi / Jurusan]</h1>
+      <p>Satu kalimat yang menjelaskan siapa kamu, keahlian utamamu, dan apa yang sedang kamu cari (magang, kerja, atau freelance).</p>
+      <div class="btns">
+        <a class="btn primary" href="#proyek">Lihat Proyek</a>
+        <a class="btn ghost" href="#kontak">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="photo" role="img" aria-label="Foto profil">Foto<br>Profil</div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>10+</b><span>Proyek</span></div>
+    <div class="stat"><b>2</b><span>Tahun pengalaman</span></div>
+    <div class="stat"><b>5</b><span>Sertifikat</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="tentang">
+    <h2>Tentang Saya</h2>
+    <p class="sub">Ceritakan latar belakangmu, minat, dan nilai yang kamu pegang dalam bekerja. Cukup 3–4 kalimat.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Data diri</h3>
+        <p>Nama: Nama Lengkap Kamu</p>
+        <p>Domisili: Kota, Provinsi</p>
+        <p>Status: Mahasiswa / Fresh graduate / Profesional</p>
+      </div>
+      <div class="card"><h3>Minat</h3>
+        <p>Tulis bidang yang kamu sukai, misalnya pengembangan web, desain, data, atau menulis.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pendidikan">
+    <h2>Pendidikan</h2>
+    <p class="sub">Urutkan dari yang terbaru.</p>
+    <div class="timeline">
+      <div class="card"><span class="meta">2022 – sekarang</span><h3>Nama Universitas</h3><p>Program Studi, IPK 3.xx / 4.00</p></div>
+      <div class="card"><span class="meta">2019 – 2022</span><h3>Nama SMA / SMK</h3><p>Jurusan</p></div>
+    </div>
+  </section>
+
+  <section id="pengalaman">
+    <h2>Pengalaman</h2>
+    <p class="sub">Magang, kerja, organisasi, atau kepanitiaan. Tulis hasil yang kamu capai.</p>
+    <div class="timeline">
+      <div class="card"><span class="meta">Jan 2025 – Jun 2025</span><h3>Posisi · Nama Perusahaan</h3><p>Apa yang kamu kerjakan dan hasilnya, misalnya "membuat fitur X yang dipakai Y pengguna".</p></div>
+      <div class="card"><span class="meta">2023 – 2024</span><h3>Jabatan · Nama Organisasi</h3><p>Tanggung jawab dan pencapaian utama.</p></div>
+    </div>
+  </section>
+
+  <section id="keahlian">
+    <h2>Keahlian</h2>
+    <p class="sub">Pisahkan antara keahlian teknis dan soft skill.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Teknis</h3>
+        <div class="bar"><div><span>HTML &amp; CSS</span><span>90%</span></div><div class="track"><i style="width:90%"></i></div></div>
+        <div class="bar"><div><span>JavaScript</span><span>75%</span></div><div class="track"><i style="width:75%"></i></div></div>
+        <div class="bar"><div><span>Git &amp; GitHub</span><span>70%</span></div><div class="track"><i style="width:70%"></i></div></div>
+      </div>
+      <div class="card"><h3>Soft skill</h3>
+        <ul class="tags"><li>Komunikasi</li><li>Kerja tim</li><li>Manajemen waktu</li><li>Problem solving</li></ul>
+        <h3 style="margin-top:1rem">Bahasa</h3>
+        <ul class="tags"><li>Indonesia (native)</li><li>Inggris (aktif)</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyek">
+    <h2>Proyek</h2>
+    <p class="sub">Pilih 3–6 proyek terbaik. Sertakan link demo atau repositori.</p>
+    <div class="grid g3">
+      <article class="card project"><h3>Nama Proyek 1</h3><p>Masalah yang diselesaikan dan peranmu.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul><a href="#">Demo</a> · <a href="#">Kode</a></article>
+      <article class="card project"><h3>Nama Proyek 2</h3><p>Masalah yang diselesaikan dan peranmu.</p>
+        <ul class="tags"><li>React</li><li>Firebase</li></ul><a href="#">Demo</a> · <a href="#">Kode</a></article>
+      <article class="card project"><h3>Nama Proyek 3</h3><p>Masalah yang diselesaikan dan peranmu.</p>
+        <ul class="tags"><li>Figma</li><li>UI/UX</li></ul><a href="#">Studi kasus</a></article>
+    </div>
+  </section>
+
+  <section id="sertifikat">
+    <h2>Sertifikat &amp; Penghargaan</h2>
+    <p class="sub">Cantumkan penerbit dan tahunnya.</p>
+    <div class="grid g3">
+      <div class="card"><h3>Nama Sertifikat</h3><p>Penerbit</p><span class="meta">2025</span></div>
+      <div class="card"><h3>Nama Sertifikat</h3><p>Penerbit</p><span class="meta">2024</span></div>
+      <div class="card"><h3>Juara / Penghargaan</h3><p>Nama lomba</p><span class="meta">2024</span></div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="contact">
+      <div>
+        <h2>Kontak</h2>
+        <p>Tertarik bekerja sama atau mau tanya-tanya? Hubungi saya lewat:</p>
+      </div>
+      <div>
+        <p>Email: <a href="mailto:emailkamu@example.com">emailkamu@example.com</a></p>
+        <p>WhatsApp: <a href="https://wa.me/6281234567890">+62 812-3456-7890</a></p>
+        <p><a href="https://github.com/usernamekamu">GitHub</a> · <a href="https://linkedin.com/in/usernamekamu">LinkedIn</a> · <a href="#">CV (PDF)</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>© 2026 Nama Kamu. Semua hak dilindungi.</footer>
+</body>
+</html>
