@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dwi Suryaji – Portofolio</title>
+<meta name="description" content="Portofolio Dwi Suryaji, Sarjana Psikologi Cum Laude. Pengalaman di SDM, rekrutmen, asesmen psikologi, dan administrasi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0a7d3e;--green-d:#06582b;--gold:#f6b81a;--gold-d:#b07d00;--bg:#f4f8f5;--ink:#1d2b22;--muted:#5d6b62;--line:#dbe6de;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:400 1rem/1.65 Poppins,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--green)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+.nav{position:sticky;top:0;z-index:10;background:var(--green);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:1rem}
+.brand{font-weight:700;display:flex;align-items:center;gap:.6rem;white-space:nowrap}
+.brand i{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--gold);color:var(--green-d);font-style:normal}
+.nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;overflow-x:auto}
+.nav a{color:#fff;text-decoration:none;font-weight:500;font-size:.9rem;white-space:nowrap}
+.nav a:hover{color:var(--gold)}
+@media(max-width:720px){.brand span{display:none}}
+.hero{background:linear-gradient(135deg,var(--green-d),var(--green));color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;bottom:-110px;width:340px;height:340px;border-radius:50%;background:var(--gold)}
+.hero .wrap{display:grid;gap:2rem;padding-top:3.5rem;padding-bottom:4.5rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:.25rem 0 1rem}
+.hero p{max-width:36rem;margin:0 0 1.5rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--gold)}
+.btn.primary{background:var(--gold);color:var(--green-d)}
+.btn.primary:hover{background:#e0a50f}
+.btn.ghost{color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.photo{width:150px;height:150px;border-radius:50%;background:#fff;color:var(--green);display:grid;place-items:center;font-weight:700;font-size:2.6rem;border:5px solid var(--gold)}
+@media(min-width:760px){.hero .wrap{grid-template-columns:1fr 220px;align-items:center}.photo{width:200px;height:200px}}
+.stats{margin-top:-2.2rem;position:relative;z-index:2}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
+.stat{background:var(--card);border-radius:14px;padding:1rem;text-align:center;box-shadow:0 4px 14px rgba(10,125,62,.12)}
+.stat b{display:block;font-size:1.6rem;color:var(--green)}
+.stat span{font-size:.85rem;color:var(--muted)}
+section{padding:3.5rem 0 0}
+h2{font-size:1.6rem;margin:0 0 .4rem;color:var(--green-d)}
+h2::after{content:"";display:block;width:52px;height:4px;border-radius:4px;background:var(--gold);margin-top:.5rem}
+.sub{color:var(--muted);margin:.75rem 0 1.5rem;max-width:44rem}
+.grid{display:grid;gap:1rem}
+@media(min-width:720px){.g2{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.25rem}
+.card h3{margin:0 0 .25rem;font-size:1.05rem}
+.card p,.card li{color:var(--muted);font-size:.93rem}
+.card p{margin:.25rem 0}
+.card ul{margin:.5rem 0 0;padding-left:1.1rem}
+.card li{margin:.35rem 0}
+.meta{font-size:.85rem;font-weight:600;color:var(--gold-d)}
+.org{font-weight:500;color:var(--green)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 0;padding:0;list-style:none}
+.tags li{background:#e6f3ea;color:var(--green-d);border-radius:999px;padding:.1rem .7rem;font-size:.8rem;font-weight:500;margin:0}
+.timeline{border-left:3px solid var(--gold);padding-left:1.25rem;display:grid;gap:1rem}
+.timeline .card{position:relative}
+.timeline .card::before{content:"";position:absolute;left:-1.85rem;top:1.4rem;width:14px;height:14px;border-radius:50%;background:var(--green);border:3px solid var(--bg)}
+.contact{background:var(--green);color:#fff;border-radius:18px;padding:2rem;display:grid;gap:1rem}
+.contact h2{color:#fff}
+.contact a{color:var(--gold)}
+footer{margin-top:3.5rem;background:var(--green-d);color:#cfe6d6;text-align:center;padding:1.25rem;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="brand"><i>D</i><span>Dwi Suryaji</span></div>
+    <ul>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#pengalaman">Pengalaman</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#organisasi">Organisasi</a></li>
+      <li><a href="#pendidikan">Pendidikan</a></li>
+      <li><a href="#sertifikat">Sertifikat</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p style="margin:0 0 .25rem;font-weight:500">Selamat datang di portofolio saya</p>
+      <h1>Halo, saya Dwi Suryaji. Sarjana Psikologi Cum Laude.</h1>
+      <p>Berpengalaman di bidang SDM, rekrutmen dan seleksi, asesmen psikologi, serta administrasi perkantoran di Polda Riau dan Bank Riau Kepri Syariah. Teliti, terstruktur, dan bekerja sesuai SOP.</p>
+      <div class="btns">
+        <a class="btn primary" href="#pengalaman">Lihat Pengalaman</a>
+        <a class="btn ghost" href="#kontak">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="photo" role="img" aria-label="Inisial Dwi Suryaji">DS</div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>3,84</b><span>IPK (Cum Laude)</span></div>
+    <div class="stat"><b>350+</b><span>Kandidat dikelola</span></div>
+    <div class="stat"><b>750+</b><span>Data di database</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="tentang">
+    <h2>Tentang Saya</h2>
+    <p class="sub">Fresh graduate Psikologi Universitas Islam Riau (IPK 3,84/4,00) dengan pengalaman profesional di Biro SDM Polda Riau dan Operations Credit PT Bank Riau Kepri Syariah. Terbiasa mengelola administrasi dan kearsipan dokumen, mengolah data dengan Microsoft Excel (Pivot Table, Data Validation, Reporting), menyusun laporan berkala, dan berkoordinasi antarunit dengan tetap menjaga kerahasiaan data. Mampu mengidentifikasi kendala administrasi dan mengusulkan perbaikan sederhana.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Data diri</h3>
+        <p>Nama: Dwi Suryaji</p>
+        <p>Domisili: Pekanbaru, Riau, Indonesia</p>
+        <p>Status: Fresh graduate Psikologi</p>
+      </div>
+      <div class="card"><h3>Fokus</h3>
+        <ul class="tags"><li>SDM &amp; Human Capital</li><li>Rekrutmen &amp; Seleksi</li><li>Asesmen Psikologi</li><li>Administrasi Perkantoran</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="pengalaman">
+    <h2>Pengalaman Kerja</h2>
+    <p class="sub">Diurutkan dari yang terbaru.</p>
+    <div class="timeline">
+      <div class="card"><span class="meta">Juni 2025 – September 2025</span>
+        <h3>Psychology Intern SDM – Human Capital</h3><p class="org">Kepolisian Daerah Riau</p>
+        <ul>
+          <li>Mengelola administrasi rekrutmen dan seleksi 350+ kandidat Polri, IPDN, dan ADC: penginputan data, screening, penjadwalan tes, pengarsipan dokumen, rekapitulasi dengan Excel, dan laporan berkala.</li>
+          <li>Mengelola candidate pool 750+ data peserta, menyusun laporan hasil akhir, dan mendistribusikan kartu kelulusan ke Polres di 12 Kabupaten/Kota se-Riau.</li>
+          <li>Mengadministrasikan alat tes psikologi dan melakukan observasi perilaku terhadap 350+ calon personel Polri.</li>
+          <li>Scoring dan validasi tes PAPI Kostick, Kraepelin, TIKI, dan Wartegg untuk 350 peserta; rekapitulasi selesai ±2 hari sesuai target.</li>
+          <li>Melaksanakan program employee engagement dan layanan konseling psikologi bagi SDM Polri.</li>
+        </ul></div>
+      <div class="card"><span class="meta">Januari 2021 – April 2021</span>
+        <h3>Administrative Intern – Credit Operations</h3><p class="org">PT Bank Riau Kepri Syariah</p>
+        <ul>
+          <li>Mendukung administrasi pengajuan kredit: surat masuk/keluar, pengarsipan fisik/digital, penginputan dan rekapitulasi data.</li>
+          <li>Memvalidasi kelengkapan dokumen calon nasabah untuk kredit PAG, PUG, dan KUR, serta menganalisis kelayakan lewat BI Checking.</li>
+          <li>Follow-up dan penjadwalan akad/pencairan untuk 7–15 nasabah per hari.</li>
+          <li>Menyusun laporan harian pencairan kredit dengan Microsoft Excel sebagai dasar monitoring manajemen.</li>
+        </ul></div>
+    </div>
+  </section>
+
+  <section id="proyek">
+    <h2>Pengalaman Proyek</h2>
+    <p class="sub">Proyek mandiri dan kepanitiaan.</p>
+    <div class="grid g2">
+      <div class="card"><span class="meta">April 2026 – sekarang</span>
+        <h3>Konselor Karier &amp; Pengembangan Diri</h3><p class="org">Freelance / Praktik Mandiri</p>
+        <ul>
+          <li>Memfasilitasi sesi konseling karier online/offline lewat observasi dan wawancara untuk menggali potensi, minat, dan hambatan karier.</li>
+          <li>Menyusun perencanaan karier dan Training Needs Analysis (TNA) dengan Excel.</li>
+          <li>Menyusun laporan evaluasi klien sebagai rencana tindak lanjut.</li>
+        </ul></div>
+      <div class="card"><span class="meta">Juli 2024 – Desember 2024</span>
+        <h3>Verifikasi Administrasi Kabupaten/Kota Layak Anak (KLA)</h3><p class="org">Anggota Tim Panelis, Provinsi Riau</p>
+        <ul>
+          <li>Memverifikasi dokumen evidence dari 12 Kabupaten/Kota berdasarkan Instrumen Evaluasi KLA.</li>
+          <li>Memberi skor dan justifikasi indikator Klaster IV (Pendidikan, Waktu Luang, dan Budaya), serta menyusun rekapitulasi hasil akhir.</li>
+        </ul></div>
+    </div>
+  </section>
+
+  <section id="organisasi">
+    <h2>Pengalaman Organisasi</h2>
+    <p class="sub">Kepemimpinan, komunikasi, dan kerja lintas tim.</p>
+    <div class="timeline">
+      <div class="card"><span class="meta">September 2025 – sekarang</span>
+        <h3>Bidang Hubungan Masyarakat (Humas)</h3><p class="org">Forum Genre Provinsi Riau</p>
+        <ul>
+          <li>Mengoordinasikan ±5 acara tingkat Provinsi sebagai Project Officer, MC, dan moderator (100+ peserta per acara).</li>
+          <li>Mengelola hubungan dengan 10+ mitra eksternal dan menjadi Liaison Officer ke 12 Kabupaten/Kota.</li>
+          <li>Menjalankan kampanye komunikasi di Instagram untuk meningkatkan jangkauan dan partisipasi.</li>
+        </ul></div>
+      <div class="card"><span class="meta">April 2023 – Desember 2025</span>
+        <h3>Fasilitator Anak Riau; Koordinator Kabupaten Kepulauan Meranti</h3><p class="org">Forum Anak Provinsi Riau</p>
+        <ul>
+          <li>Memfasilitasi 12 program edukasi dan capacity building untuk 175+ anak di 12 Kabupaten/Kota.</li>
+          <li>Menjalankan rekrutmen pengurus baru: screening 45+ kandidat, pengelolaan candidate pool, dan onboarding.</li>
+          <li>Mengoordinasikan 5 klaster evaluasi Kabupaten Layak Anak dan menyusun laporan bulanan.</li>
+        </ul></div>
+      <div class="card"><span class="meta">Juni 2023 – September 2025</span>
+        <h3>Anggota Tim Preventif</h3><p class="org">Satgas PPKS Universitas Islam Riau</p>
+        <ul>
+          <li>Sosialisasi pencegahan kekerasan seksual di 9 fakultas dengan jangkauan 150+ peserta.</li>
+          <li>Merancang dan menjalankan 10 program preventif lintas divisi, serta menyusun materi edukasi dan publikasi.</li>
+        </ul></div>
+    </div>
+  </section>
+
+  <section id="pendidikan">
+    <h2>Pendidikan</h2>
+    <div class="timeline" style="margin-top:1.5rem">
+      <div class="card"><span class="meta">September 2022 – April 2026</span>
+        <h3>Sarjana Psikologi</h3><p class="org">Universitas Islam Riau</p>
+        <p>IPK 3,84/4,00 (Cum Laude)</p>
+        <p>Mata kuliah relevan: Psikologi Industri &amp; Organisasi, Intervensi Industri &amp; Organisasi, Rekrutmen &amp; Seleksi, Praktikum Observasi dan Wawancara, Manajemen Administrasi SDM.</p></div>
+    </div>
+  </section>
+
+  <section id="sertifikat">
+    <h2>Sertifikasi &amp; Pelatihan</h2>
+    <div class="grid g2" style="margin-top:1.5rem">
+      <div class="card"><h3>Human Capital Development: Employee Counseling &amp; Mentoring Program</h3><p>Kemenkeu RI</p><span class="meta">2026</span></div>
+      <div class="card"><h3>Modern Human Resource Management: Recruitment and Selection Process</h3><p>Alison</p><span class="meta">2026</span></div>
+      <div class="card"><h3>Sertifikasi SNI ISO 45001:2018 (SMK3)</h3><p>Badan Standardisasi Nasional</p><span class="meta">2026</span></div>
+      <div class="card"><h3>Sertifikasi SNI ISO 31000 Manajemen Risiko</h3><p>Badan Standardisasi Nasional</p><span class="meta">2026</span></div>
+      <div class="card"><h3>Pelatihan Fasilitator dan Konselor Sebaya</h3><p>UNICEF Indonesia</p><span class="meta">2025</span></div>
+      <div class="card"><h3>Training of Trainers (ToT) Fasilitator Forum Anak Riau</h3><p>Kementerian PPPA RI</p><span class="meta">2024</span></div>
+      <div class="card"><h3>Bootcamp Microsoft Excel</h3><p>Edpert.id</p><span class="meta">2024</span></div>
+      <div class="card"><h3>Sertifikat Kompetensi KKNI Level II, Akuntansi dan Keuangan Lembaga</h3><p>BNSP</p><span class="meta">2022</span></div>
+    </div>
+  </section>
+
+  <section id="keahlian">
+    <h2>Keahlian</h2>
+    <div class="grid g2" style="margin-top:1.5rem">
+      <div class="card"><h3>Administrasi &amp; Data</h3>
+        <ul class="tags"><li>Administrasi perkantoran</li><li>Surat masuk/keluar</li><li>Kearsipan fisik/digital</li><li>Data entry</li><li>Rekapitulasi data</li><li>Laporan berkala</li><li>Penerapan SOP</li><li>Kerahasiaan data</li></ul>
+        <h3 style="margin-top:1rem">Software</h3>
+        <ul class="tags"><li>Excel (Pivot Table, VLOOKUP, XLOOKUP, COUNTIF, SUMIF, Data Validation)</li><li>Microsoft Office</li><li>Google Workspace</li><li>Canva</li></ul></div>
+      <div class="card"><h3>SDM &amp; Psikologi</h3>
+        <ul class="tags"><li>Recruitment Administration</li><li>Candidate Screening</li><li>Candidate Pool Management</li><li>Psychological Test Administration</li><li>Scoring &amp; Rekapitulasi</li><li>Onboarding Support</li><li>Training Needs Analysis</li><li>Employee Counseling Support</li></ul>
+        <h3 style="margin-top:1rem">Soft skill</h3>
+        <ul class="tags"><li>Komunikasi</li><li>Public Speaking &amp; Fasilitasi</li><li>Stakeholder Management</li><li>Koordinasi Acara</li><li>Manajemen Waktu</li><li>Problem Solving</li><li>Ketelitian</li><li>Kerja Tim</li></ul>
+        <h3 style="margin-top:1rem">Bahasa</h3>
+        <ul class="tags"><li>Indonesia (Native)</li><li>Inggris (Aktif)</li><li>Melayu (Aktif)</li></ul></div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="contact">
+      <div>
+        <h2>Kontak</h2>
+        <p>Tertarik bekerja sama atau ingin berdiskusi? Hubungi saya lewat:</p>
+      </div>
+      <div>
+        <p>Email: <a href="mailto:dwisurya.id22@gmail.com">dwisurya.id22@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/dwisuryaji">linkedin.com/in/dwisuryaji</a></p>
+        <p>Lokasi: Pekanbaru, Riau, Indonesia</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>© 2026 Dwi Suryaji. Semua hak dilindungi.</footer>
+</body>
+</html>
